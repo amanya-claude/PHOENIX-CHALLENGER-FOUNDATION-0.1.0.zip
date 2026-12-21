@@ -1,4 +1,4 @@
-package com.phoenix.challenger
+package com.phoenix.challenger21promax
 
 import android.content.Intent
 import android.net.Uri
