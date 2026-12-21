@@ -153,7 +153,7 @@ private fun ModuleScreen(module: Module, onBack: () -> Unit, onAction: (Intent) 
             }
             "Shield" -> {
                 InfoPanel("Privacy and security", "Use Android's built-in security and app permission controls. PHOENIX does not claim to replace Android security.")
-                ActionButton("Open app settings") { onAction(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:com.phoenix.challenger"))) }
+                ActionButton("Open app settings") { onAction(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:com.phoenix.challenger21promax"))) }
                 ActionButton("Open security settings") { onAction(Intent(Settings.ACTION_SECURITY_SETTINGS)) }
             }
             "Power" -> {
