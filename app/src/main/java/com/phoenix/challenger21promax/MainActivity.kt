@@ -169,7 +169,29 @@ private fun ModuleScreen(module: Module, onBack: () -> Unit, onAction: (Intent) 
                 ActionButton("Open storage settings") { onAction(Intent(Settings.ACTION_INTERNAL_STORAGE_SETTINGS)) }
             }
             "Interface" -> InfoPanel("Launcher foundation", "This app can be selected as the default Home app. More wallpaper, icon, widget and gesture controls will be added in later builds.")
-            "Evolution" -> InfoPanel("Build 0.1.0", "Fresh PHOENIX foundation. Future releases will be versioned, tested and signed before installation. No automatic system updates are enabled in this prototype.")
+            "Evolution" -> {
+    InfoPanel(
+        "PHOENIX FOUNDATION 1.1",
+        """
+        PROJECT: PHOENIX CHALLENGER 21 PRO MAX
+
+        MANUFACTURER: ${android.os.Build.MANUFACTURER}
+        DEVICE: ${android.os.Build.MODEL}
+        ANDROID: ${android.os.Build.VERSION.RELEASE}
+        SDK VERSION: ${android.os.Build.VERSION.SDK_INT}
+        ARCHITECTURE: ${android.os.Build.SUPPORTED_ABIS.firstOrNull() ?: "Unknown"}
+
+        STATUS: FOUNDATION ACTIVE
+
+        DEVELOPMENT:
+        Camera integration
+        Device control centre
+        PHOENIX AI
+        Launcher development
+        Gold visual identity
+        """.trimIndent()
+    )
+            }
             else -> InfoPanel(module.title, "This department has a working navigation screen. Its full features are planned for later development.")
         }
     }
